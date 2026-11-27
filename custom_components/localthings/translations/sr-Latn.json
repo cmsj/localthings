@@ -1431,6 +1431,12 @@
           "aiindirect": "AI indirektno"
         }
       },
+      "vertical_angle": {
+        "name": "Vertikalni ugao protoka vazduha"
+      },
+      "horizontal_angle": {
+        "name": "Horizontalni ugao protoka vazduha"
+      },
       "wash_zone": {
         "name": "Zona pranja",
         "state": {

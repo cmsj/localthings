@@ -1420,6 +1420,12 @@
           "aiindirect": "Indireto com IA"
         }
       },
+      "vertical_angle": {
+        "name": "Ângulo vertical do fluxo de ar"
+      },
+      "horizontal_angle": {
+        "name": "Ângulo horizontal do fluxo de ar"
+      },
       "wash_zone": {
         "name": "Zona de lavagem",
         "state": {

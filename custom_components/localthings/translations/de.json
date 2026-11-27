@@ -1420,6 +1420,12 @@
           "aiindirect": "KI indirekt"
         }
       },
+      "vertical_angle": {
+        "name": "Vertikaler Luftstromwinkel"
+      },
+      "horizontal_angle": {
+        "name": "Horizontaler Luftstromwinkel"
+      },
       "wash_zone": {
         "name": "Spülzone",
         "state": {

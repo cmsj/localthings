@@ -1420,6 +1420,12 @@
           "aiindirect": "AI indirect"
         }
       },
+      "vertical_angle": {
+        "name": "Verticale luchtstroomhoek"
+      },
+      "horizontal_angle": {
+        "name": "Horizontale luchtstroomhoek"
+      },
       "wash_zone": {
         "name": "Wasgebied",
         "state": {

@@ -1420,6 +1420,12 @@
           "aiindirect": "AI 간접풍"
         }
       },
+      "vertical_angle": {
+        "name": "상하 풍향 각도"
+      },
+      "horizontal_angle": {
+        "name": "좌우 풍향 각도"
+      },
       "wash_zone": {
         "name": "세척 구역",
         "state": {

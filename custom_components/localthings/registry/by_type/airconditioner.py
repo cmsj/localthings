@@ -86,6 +86,7 @@ REGISTRY = DeviceRegistry(
             airconditioner.AUTO_CHANGEOVER,
             airconditioner.DUAL_SETPOINT,
             airconditioner.AI_MOTION_WIND,
+            airconditioner.WIND_OSCILLATION,
             # AI Air Combo ventilator (issue #551): the same device-wide away
             # flag the EHS reports.
             airconditioner.INTERLOCK,

@@ -1397,6 +1397,36 @@ AI_MOTION_WIND = Capability(
     ),
 )
 
+
+# Fixed vane angles on the 2-axis oscillation resource (issue #929,
+# TP1X_DA-AC-RAC-01011). The app offers an angle only while that axis is
+# fixed, so the write fixes the axis along with the angle; climate.py's swing
+# fallback writes the same Swing|Fix fields. Not yet confirmed live.
+def _vane_angle_select(axis):
+    field = f"{axis}Angle"
+    options_field = f"supported{axis.capitalize()}Angle"
+
+    def _write(p, rep, href=None):
+        if p not in (rep.get(options_field) or ()):
+            return None
+        return ["wind", "oscillation", "vs", "0"], {axis: "Fix", field: p}
+
+    return SelectDesc(
+        key=f"{axis}_angle",
+        field=field,
+        icon="mdi:angle-acute",
+        options_field=options_field,
+        exists_fn=lambda rep, resources: field in rep and bool(rep.get(options_field)),
+        write_fn=_write,
+    )
+
+
+WIND_OSCILLATION = Capability(
+    href=HREF_WIND_OSCILLATION,
+    poll_tier="warm",
+    entities=(_vane_angle_select("vertical"), _vane_angle_select("horizontal")),
+)
+
 # Ventilator interlock (issue #551, TP1X_DA-AC-RHS-01001), presumably with the
 # indoor units paired in /rhs/connecteddevice/vs/0.
 # Bare On/Off like AUTO_CHANGEOVER; the write is not yet confirmed live.
@@ -2090,12 +2120,13 @@ _AC_IGNORED = [
 ]
 
 # Built as bare no-entity caps; folded into the AC registry (not global).
-# HREF_TEMP_CURRENT and HREF_TEMPS_VS are excluded -- CURRENT_TEMPERATURE /
-# CURRENT_TEMPERATURE_VS above already cover those with real entities.
+# HREF_TEMP_CURRENT, HREF_TEMPS_VS and HREF_WIND_OSCILLATION are excluded --
+# CURRENT_TEMPERATURE / CURRENT_TEMPERATURE_VS / WIND_OSCILLATION above already
+# cover those with real entities.
 COVERAGE = [
     Capability(href=h, poll_tier="warm")
     for h in CLIMATE_CONSUMED_HREFS
-    if h not in (HREF_TEMP_CURRENT, HREF_TEMPS_VS)
+    if h not in (HREF_TEMP_CURRENT, HREF_TEMPS_VS, HREF_WIND_OSCILLATION)
 ] + [Capability(href=h) for h in _AC_IGNORED]
 
 

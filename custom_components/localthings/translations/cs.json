@@ -1420,6 +1420,12 @@
           "aiindirect": "AI nepřímé"
         }
       },
+      "vertical_angle": {
+        "name": "Svislý úhel proudění vzduchu"
+      },
+      "horizontal_angle": {
+        "name": "Vodorovný úhel proudění vzduchu"
+      },
       "wash_zone": {
         "name": "Zóna mytí",
         "state": {

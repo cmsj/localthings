@@ -1420,6 +1420,12 @@
           "aiindirect": "AI nepriame"
         }
       },
+      "vertical_angle": {
+        "name": "Zvislý uhol prúdenia vzduchu"
+      },
+      "horizontal_angle": {
+        "name": "Vodorovný uhol prúdenia vzduchu"
+      },
       "wash_zone": {
         "name": "Zóna umývania",
         "state": {

@@ -1420,6 +1420,12 @@
           "aiindirect": "AI pośredni"
         }
       },
+      "vertical_angle": {
+        "name": "Pionowy kąt nawiewu"
+      },
+      "horizontal_angle": {
+        "name": "Poziomy kąt nawiewu"
+      },
       "wash_zone": {
         "name": "Strefa mycia",
         "state": {

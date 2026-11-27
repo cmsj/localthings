@@ -1431,6 +1431,12 @@
           "aiindirect": "AI indirect"
         }
       },
+      "vertical_angle": {
+        "name": "Vertical airflow angle"
+      },
+      "horizontal_angle": {
+        "name": "Horizontal airflow angle"
+      },
       "wash_zone": {
         "name": "Wash zone",
         "state": {

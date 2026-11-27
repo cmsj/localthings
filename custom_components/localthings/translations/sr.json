@@ -1431,6 +1431,12 @@
           "aiindirect": "AI индиректно"
         }
       },
+      "vertical_angle": {
+        "name": "Вертикални угао протока ваздуха"
+      },
+      "horizontal_angle": {
+        "name": "Хоризонтални угао протока ваздуха"
+      },
       "wash_zone": {
         "name": "Зона прања",
         "state": {
